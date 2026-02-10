@@ -7,6 +7,7 @@ import { usePathname } from 'next/navigation'
 const navLinks = [
   { href: '/features', label: 'Features' },
   { href: '/map', label: 'Galaxy Map', style: { whiteSpace: 'nowrap' as const } },
+  { href: '/agents', label: 'AI Agents', style: { whiteSpace: 'nowrap' as const } },
   { href: '/clients', label: 'Clients' },
   { href: '/forum', label: 'Forum' },
 ]

@@ -296,6 +296,11 @@
   color: var(--chrome-silver);
 }
 
+.agentsCta {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
 /* === Setup Guide Section === */
 .setupSection {
   background: linear-gradient(180deg, var(--space-black) 0%, var(--deep-void) 50%, var(--space-black) 100%);
