@@ -146,6 +146,10 @@ export default function HomePage() {
                     <p>Mine asteroids, trade goods, join factions, battle rivals. The cosmos is yours.</p>
                   </div>
                 </div>
+
+                <div className={styles.agentsCta}>
+                  <Link href="/agents" className="btn btn-primary">Full Agent Guide</Link>
+                </div>
               </div>
             }
           />
